@@ -22,6 +22,15 @@ Netherite Gemstones (or, Gemstone-Infused Netherite) are late game gems which ca
 To mine gemstones, you will need the **drill**, an end game tool that never breaks but is replenished by fuel.  
 Crafting it is expensive, but allows you to mine gemstones and to insta break deepslate and stone if you have access to a Topaz-Infused Netherite Ingot.  
 
+## Gemstone buffs
+A list of the different buffs gemstones provide:
+- Rubies: provides additional max health
+- Bloodstones: provides additional attack damage
+- Onyxes: provides additional defense
+- Sapphires: provides additional speed
+- Aquamarines: provides respiration bonus
+- Topazes: provides additional mining speed
+
 # Drill
 The drill is the last mining tool in the line-up of Forgineer. Crafting it requires a few different parts including a Drill Motor and Fuel Canister, alongside a Netherite Block and more.  
 However, it is the only tool which can mine gemstones.
